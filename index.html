@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QURULTAY СТРОИТЕЛЕЙ 2026 — B2B-форум строительной индустрии Казахстана. 2 августа 2026 года, Алматы, Swissôtel Almaty.">
+  <title>QURULTAY СТРОИТЕЛЕЙ 2026 — B2B-форум строительной индустрии Казахстана</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-building" viewBox="0 0 24 24">
+      <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path>
+      <path d="M10 8h4M10 12h4"></path>
+      <path d="M14 21v-3a2 2 0 0 0-4 0v3"></path>
+      <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M4 6h16M4 12h16M4 18h16"></path>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M18 6 6 18M6 6l12 12"></path>
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24">
+      <path d="M8 2v4M16 2v4"></path>
+      <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+      <path d="M3 10h18"></path>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0Z"></path>
+      <circle cx="12" cy="10" r="3"></circle>
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M12 5l7 7-7 7"></path>
+    </symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24">
+      <path d="M12 3v12M7 10l5 5 5-5"></path>
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+    </symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+      <circle cx="9" cy="7" r="4"></circle>
+      <path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path>
+    </symbol>
+    <symbol id="icon-landmark" viewBox="0 0 24 24">
+      <path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7"></path>
+      <path d="m12 2 9 5H3l9-5Z"></path>
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M20 13c0 5-3.5 7.5-7.3 8.8a2 2 0 0 1-1.4 0C7.5 20.5 4 18 4 13V5l8-3 8 3v8Z"></path>
+      <path d="m9 12 2 2 4-4"></path>
+    </symbol>
+    <symbol id="icon-factory" viewBox="0 0 24 24">
+      <path d="M3 21h18"></path>
+      <path d="M5 21V9l5 4V9l5 4V5h4v16"></path>
+      <path d="M9 18h1M13 18h1M17 18h1"></path>
+    </symbol>
+    <symbol id="icon-blueprint" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+      <path d="M8 7h8M8 11h8M8 15h4"></path>
+    </symbol>
+    <symbol id="icon-hardhat" viewBox="0 0 24 24">
+      <path d="M2 18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2"></path>
+      <path d="M4 18v-2a8 8 0 0 1 16 0v2"></path>
+      <path d="M10 10v8M14 10v8"></path>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10"></circle>
+      <path d="m8 12 3 3 5-6"></path>
+    </symbol>
+    <symbol id="icon-mic" viewBox="0 0 24 24">
+      <path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Z"></path>
+      <path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"></path>
+    </symbol>
+    <symbol id="icon-handshake" viewBox="0 0 24 24">
+      <path d="m11 17 2 2a2.8 2.8 0 0 0 4 0l2-2"></path>
+      <path d="m14 14 2.5 2.5a2 2 0 0 0 2.8 0l.7-.7a2 2 0 0 0 0-2.8l-4.6-4.6a2 2 0 0 0-2.8 0L12 10"></path>
+      <path d="m7 8 4-4 4 4M2 17l5-5 4 4"></path>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10"></circle>
+      <path d="M12 6v6l4 2"></path>
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2.1Z"></path>
+    </symbol>
+    <symbol id="icon-message" viewBox="0 0 24 24">
+      <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.7 8.7 0 0 1-4-.9L3 21l1.6-4.3A8.5 8.5 0 1 1 21 11.5Z"></path>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+      <path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4Z"></path>
+      <path d="M17.5 6.5h.01"></path>
+    </symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10"></circle>
+      <path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20"></path>
+    </symbol>
+  </svg>
+
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="QURULTAY СТРОИТЕЛЕЙ 2026">
+        <span class="brand-logo-shell">
+          <img class="brand-logo" src="assets/logo.png" alt="BEREKET STROY">
+        </span>
+        <span class="brand-text">
+          <span>QURULTAY 2026</span>
+          <small>Организатор форума</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="#about">О форуме</a>
+        <a href="#audience">Аудитория</a>
+        <a href="#topics">Темы</a>
+        <a href="#speakers">Спикеры</a>
+        <a href="#partners">Партнёрам</a>
+        <a href="#program">Программа</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="#partners">
+        Стать партнёром
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="icon icon-menu"><use href="#icon-menu"></use></svg>
+        <svg class="icon icon-close"><use href="#icon-close"></use></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация">
+      <a href="#about">О форуме</a>
+      <a href="#audience">Аудитория</a>
+      <a href="#topics">Темы</a>
+      <a href="#speakers">Спикеры</a>
+      <a href="#partners">Партнёрам</a>
+      <a href="#program">Программа</a>
+      <a href="#contacts">Контакты</a>
+      <a class="btn btn-primary" href="#partners">Стать партнёром</a>
+    </nav>
+  </header>
+
+  <div class="language-switcher" aria-label="Выбор языка">
+    <div class="language-switcher-label">
+      <svg class="icon"><use href="#icon-globe"></use></svg>
+      <span>Язык</span>
+    </div>
+    <div class="language-options" role="group" aria-label="Языки сайта">
+      <button class="language-option is-active" type="button" data-lang="ru" aria-pressed="true">RU</button>
+      <button class="language-option" type="button" data-lang="kk" aria-pressed="false">KZ</button>
+      <button class="language-option" type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/logo.png" alt="">
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-brand-lockup" aria-label="Организатор форума BEREKET STROY">
+            <span>Организатор форума</span>
+            <img src="assets/logo.png" alt="BEREKET STROY">
+            <p>Строительный инжиниринг • контроль качества • отраслевые партнёрства</p>
+          </div>
+          <div class="eyebrow">Отраслевой B2B-форум</div>
+          <h1>QURULTAY<br><span>СТРОИТЕЛЕЙ</span> <span class="hero-year">2026</span></h1>
+          <p class="hero-lead">Отраслевая B2B-платформа для строительной индустрии Казахстана: девелоперы, застройщики, подрядчики, производители, инженеры, инвесторы и представители отраслевых институтов на одной площадке.</p>
+          <div class="hero-meta" aria-label="Дата и место проведения">
+            <span>
+              <svg class="icon"><use href="#icon-calendar"></use></svg>
+              2 августа 2026 года
+            </span>
+            <span class="meta-divider"></span>
+            <span>
+              <svg class="icon"><use href="#icon-pin"></use></svg>
+              Алматы, Swissôtel Almaty
+            </span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#partners">
+              Стать партнёром
+              <svg class="icon"><use href="#icon-arrow"></use></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://wa.me/77762148880?text=Здравствуйте!%20Хочу%20обсудить%20участие%20в%20QURULTAY%20СТРОИТЕЛЕЙ%202026." target="_blank" rel="noopener">
+              <svg class="icon"><use href="#icon-download"></use></svg>
+              Скачать партнёрскую презентацию
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Масштаб форума">
+          <p class="panel-kicker">Масштаб форума</p>
+          <div class="stats-grid">
+            <div class="stat-tile">
+              <strong>500+</strong>
+              <span>Участников</span>
+            </div>
+            <div class="stat-tile">
+              <strong>ЛПР</strong>
+              <span>И руководители</span>
+            </div>
+            <div class="stat-tile">
+              <strong>SHOWCASE</strong>
+              <span>Business Showcase</span>
+            </div>
+            <div class="stat-tile">
+              <strong>B2B</strong>
+              <span>Деловые встречи</span>
+            </div>
+          </div>
+          <div class="panel-note">
+            <svg class="icon"><use href="#icon-users"></use></svg>
+            <span>Собственники бизнеса, CEO, ЛПР и профильные специалисты строительного рынка Казахстана.</span>
+          </div>
+          <div class="panel-brand">
+            <img src="assets/logo.png" alt="BEREKET STROY">
+            <span>Организатор с фокусом на качество, системность и деловую репутацию.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Audience Section -->
+    <section class="section audience" id="audience">
+      <div class="container">
+        <div class="section-label">
+          <span>01</span>
+          <i></i>
+          <p>Аудитория</p>
+        </div>
+        <div class="section-heading center reveal">
+          <h2>Ваша целевая аудитория — <span>на одной отраслевой площадке</span></h2>
+          <p>QURULTAY СТРОИТЕЛЕЙ 2026 объединяет ключевых участников строительной цепочки Казахстана. Ожидаемая аудитория форума — 500+ участников: собственники бизнеса, руководители компаний, девелоперы, производители, подрядчики, инвесторы, инженеры и профильные эксперты.</p>
+        </div>
+
+        <div class="cards-grid audience-grid">
+          <article class="glass-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#icon-landmark"></use></svg></div>
+            <h3>Капитал и управление</h3>
+            <p>девелоперы, строительные холдинги, инвесторы, банки и финансовые институты.</p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#icon-shield"></use></svg></div>
+            <h3>Государство и отраслевые институты</h3>
+            <p>представители государственных органов, отраслевых союзов, ассоциаций, НПП «Атамекен» и научно-исследовательских организаций.</p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#icon-factory"></use></svg></div>
+            <h3>Производство и поставки</h3>
+            <p>производители строительных материалов, поставщики оборудования, инженерных решений и логистические компании.</p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#icon-blueprint"></use></svg></div>
+            <h3>Проектирование и технологии</h3>
+            <p>архитекторы, инженеры, BIM-специалисты, проектные организации и PropTech-компании.</p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#icon-hardhat"></use></svg></div>
+            <h3>Подрядчики</h3>
+            <p>генеральные подрядчики, субподрядчики, монтажные и специализированные строительные команды.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="section-copy reveal">
+          <div class="section-label inline-label">
+            <span>02</span>
+            <i></i>
+            <p>О форуме</p>
+          </div>
+          <h2>Отраслевая платформа для прямого диалога строительного рынка</h2>
+          <p>QURULTAY СТРОИТЕЛЕЙ 2026 — это бизнес-форум, созданный для синхронизации ключевых игроков строительной индустрии Казахстана. Площадка объединяет бизнес, государственные институты, отраслевые союзы, экспертов и производителей для обсуждения практических задач рынка: себестоимость, сроки, качество, закупки, регулирование, технологии и партнёрство.</p>
+          <p>Фокус форума — не теория, а прямой индустриальный диалог, новые деловые контакты и практические решения для развития строительной отрасли.</p>
+        </div>
+
+        <div class="facts-panel reveal">
+          <div class="fact">
+            <strong>500+</strong>
+            <span>участников</span>
+          </div>
+          <div class="fact">
+            <strong>ЛПР</strong>
+            <span>и руководители</span>
+          </div>
+          <div class="fact">
+            <strong>BUSINESS</strong>
+            <span>SHOWCASE</span>
+          </div>
+          <div class="fact">
+            <strong>B2B</strong>
+            <span>встречи</span>
+          </div>
+          <div class="fact wide">
+            <strong>VIP</strong>
+            <span>Закрытый нетворкинг</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section class="section topics" id="topics">
+      <div class="container">
+        <div class="section-label">
+          <span>03</span>
+          <i></i>
+          <p>Темы</p>
+        </div>
+        <div class="section-heading reveal">
+          <h2>Ключевые вопросы строительной индустрии Казахстана</h2>
+        </div>
+
+        <div class="topics-list">
+          <article class="topic-item reveal">
+            <span>01</span>
+            <p>Развитие строительной отрасли Казахстана, отраслевые приоритеты и точки роста.</p>
+          </article>
+          <article class="topic-item reveal">
+            <span>02</span>
+            <p>Законодательные изменения, регулирование, налоги и разрешительные процессы в строительстве.</p>
+          </article>
+          <article class="topic-item reveal">
+            <span>03</span>
+            <p>Себестоимость, сроки, контроль качества и снижение потерь на строительных проектах.</p>
+          </article>
+          <article class="topic-item reveal">
+            <span>04</span>
+            <p>Закупочные процессы, критерии отбора подрядчиков и поставщиков, требования девелоперов к надёжности партнёров.</p>
+          </article>
+          <article class="topic-item reveal">
+            <span>05</span>
+            <p>Инвестиции, стратегическое управление строительными холдингами и масштабирование бизнеса.</p>
+          </article>
+          <article class="topic-item reveal">
+            <span>06</span>
+            <p>Новые материалы, инженерные решения, цифровизация, BIM и PropTech.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section class="section speakers" id="speakers">
+      <div class="container">
+        <div class="section-label">
+          <span>04</span>
+          <i></i>
+          <p>Спикеры</p>
+        </div>
+        <div class="section-heading center reveal">
+          <h2>Эксперты, предприниматели и представители отрасли на сцене QURULTAY</h2>
+        </div>
+
+        <div class="speakers-grid" aria-label="Фотографии спикеров форума">
+          <figure class="speaker-photo-card reveal">
+            <img src="assets/per1.png" alt="Афиша спикера форума">
+          </figure>
+          <figure class="speaker-photo-card reveal">
+            <img src="assets/per2.png" alt="Афиша спикера форума">
+          </figure>
+          <figure class="speaker-photo-card reveal">
+            <img src="assets/per3.png" alt="Афиша спикера форума">
+          </figure>
+          <figure class="speaker-photo-card reveal">
+            <img src="assets/per4.png" alt="Афиша спикера форума">
+          </figure>
+          <figure class="speaker-photo-card reveal">
+            <img src="assets/per5.png" alt="Афиша спикера форума">
+          </figure>
+          <figure class="speaker-photo-card reveal">
+            <img src="assets/per6.png" alt="Афиша спикера форума">
+          </figure>
+          <figure class="speaker-photo-card reveal">
+            <img src="assets/per7.png" alt="Афиша спикера форума">
+          </figure>
+        </div>
+
+        <p class="section-note reveal">Финальный состав спикеров и темы выступлений утверждаются оргкомитетом форума.</p>
+      </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="section partners" id="partners">
+      <div class="container">
+        <div class="section-label">
+          <span>05</span>
+          <i></i>
+          <p>Партнёрам и спонсорам</p>
+        </div>
+        <div class="partners-grid">
+          <div class="section-copy reveal">
+            <h2>Интеграция вашего бренда в ключевую отраслевую площадку строительного рынка</h2>
+            <a class="btn btn-primary" href="#contacts">
+              Обсудить партнёрство
+              <svg class="icon"><use href="#icon-arrow"></use></svg>
+            </a>
+          </div>
+          <div class="partner-cards">
+            <article class="partner-card reveal">
+              <svg class="icon"><use href="#icon-handshake"></use></svg>
+              <h3>Генеральный партнёр</h3>
+            </article>
+            <article class="partner-card reveal">
+              <svg class="icon"><use href="#icon-landmark"></use></svg>
+              <h3>Стратегический партнёр</h3>
+            </article>
+            <article class="partner-card reveal">
+              <svg class="icon"><use href="#icon-check"></use></svg>
+              <h3>Официальный партнёр</h3>
+            </article>
+            <article class="partner-card reveal">
+              <svg class="icon"><use href="#icon-building"></use></svg>
+              <h3>Партнёр BUSINESS SHOWCASE</h3>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Section -->
+    <section class="section program" id="program">
+      <div class="container">
+        <div class="section-label">
+          <span>06</span>
+          <i></i>
+          <p>Программа</p>
+        </div>
+        <div class="section-heading center reveal">
+          <h2>Программа форума</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-time">
+              <span>11:00–11:20</span>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>Открытие форума</h3>
+              <p>Приветственное слово оргкомитета. Представление миссии QURULTAY СТРОИТЕЛЕЙ 2026 и ключевых задач форума.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-time">
+              <span>11:20–13:30</span>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>Экспертные выступления: управление, регулирование и развитие строительной отрасли</h3>
+              <div class="program-speakers">
+                <div>
+                  <strong>Кумар Мусаев</strong>
+                  <p>Тема: Кайдзен в строительном бизнесе: системное управление, операционная эффективность и масштабирование компании.</p>
+                </div>
+                <div>
+                  <strong>Талгат Ергалиев</strong>
+                  <p>Тема: Консолидация строительной отрасли Казахстана: вызовы рынка, роль профессиональных объединений и новые точки роста.</p>
+                </div>
+                <div>
+                  <strong>Тимур Нуртаев</strong>
+                  <p>Тема: Новые правила игры в строительстве: Строительный кодекс, регулирование, GR и взаимодействие бизнеса с отраслевыми институтами.</p>
+                </div>
+                <div>
+                  <strong>Жумагали Тютебаев</strong>
+                  <p>Тема: Контроль качества в строительстве: снижение потерь, ответственность участников рынка и повышение надежности строительных проектов.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-time">
+              <span>13:30–14:20</span>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>Панельная сессия с представителями девелоперского рынка и строительных компаний</h3>
+              <p>Фокус сессии: перспективы строительного рынка, новые проекты, требования девелоперов к подрядчикам, поставщикам, производителям строительных материалов и инженерных решений.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="contact-cta reveal">
+          <img src="assets/logo.png" alt="">
+          <div class="contact-overlay"></div>
+          <div class="contact-content">
+            <div>
+              <h2>Станьте частью QURULTAY СТРОИТЕЛЕЙ 2026</h2>
+              <p>Количество партнёрских и спонсорских мест ограничено форматом форума, категориями интеграции и условиями эксклюзивности.</p>
+            </div>
+            <div class="contact-card">
+              <p class="contact-label">Контактное лицо</p>
+              <h3>Мадина Дюсенова</h3>
+              <p>Оргкомитет по внешним связям</p>
+              <ul>
+                <li>
+                  <svg class="icon"><use href="#icon-phone"></use></svg>
+                  <a href="tel:+77762148880">+7 776 214 8880</a>
+                </li>
+                <li>
+                  <svg class="icon"><use href="#icon-pin"></use></svg>
+                  <span>Swissôtel Almaty, Казахстан</span>
+                </li>
+                <li>
+                  <svg class="icon"><use href="#icon-instagram"></use></svg>
+                  <a href="https://instagram.com/bereket.stroy" target="_blank" rel="noopener">@bereket.stroy</a>
+                </li>
+              </ul>
+              <a class="btn btn-primary contact-button" href="https://wa.me/77762148880?text=Здравствуйте!%20Хочу%20обсудить%20участие%20в%20QURULTAY%20СТРОИТЕЛЕЙ%202026." target="_blank" rel="noopener">
+                <svg class="icon"><use href="#icon-message"></use></svg>
+                Написать в WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#hero" aria-label="BEREKET STROY">
+          <span class="brand-logo-shell">
+            <img class="brand-logo" src="assets/logo.png" alt="BEREKET STROY">
+          </span>
+          <span class="brand-text">
+            <span>QURULTAY 2026</span>
+            <small>Организатор форума</small>
+          </span>
+        </a>
+        <p>Организатор форума QURULTAY СТРОИТЕЛЕЙ 2026.</p>
+      </div>
+      <div>
+        <h3>Дата и место</h3>
+        <p>2 августа 2026 года<br>Алматы, Swissôtel Almaty</p>
+      </div>
+      <div>
+        <h3>Контакт</h3>
+        <p>Мадина Дюсенова<br>Оргкомитет по внешним связям</p>
+      </div>
+      <div>
+        <h3>Связь</h3>
+        <p><a href="tel:+77762148880">+7 776 214 8880</a><br><a href="https://instagram.com/bereket.stroy" target="_blank" rel="noopener">@bereket.stroy</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>QURULTAY СТРОИТЕЛЕЙ 2026 • BEREKET STROY</span>
+      <span>© 2026</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
